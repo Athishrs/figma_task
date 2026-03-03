@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard — To-Do List App</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- ========== LEFT SIDEBAR ========== -->
+    <aside class="sidebar">
+      <div class="sidebar-top">
+        <div class="profile-section">
+          <img src="images/profile.png" alt="Sundar Gurung" class="profile-avatar">
+          <h3 class="profile-name">Sundar Gurung</h3>
+          <p class="profile-email">sundargurung360@gmail.com</p>
+        </div>
+
+        <nav class="sidebar-nav">
+          <a href="#" class="nav-item active">
+            <span class="material-icons-outlined">dashboard</span>
+            <span>Dashboard</span>
+          </a>
+          <a href="#" class="nav-item">
+            <span class="material-icons-outlined">priority_high</span>
+            <span>Vital Task</span>
+          </a>
+          <a href="#" class="nav-item">
+            <span class="material-icons-outlined">assignment</span>
+            <span>My Task</span>
+          </a>
+          <a href="#" class="nav-item">
+            <span class="material-icons-outlined">category</span>
+            <span>Task Categories</span>
+          </a>
+          <a href="#" class="nav-item">
+            <span class="material-icons-outlined">settings</span>
+            <span>Settings</span>
+          </a>
+          <a href="#" class="nav-item">
+            <span class="material-icons-outlined">help_outline</span>
+            <span>Help</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="sidebar-bottom">
+        <a href="#" class="nav-item logout">
+          <span class="material-icons-outlined">logout</span>
+          <span>Logout</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- ========== MAIN CONTENT ========== -->
+    <main class="main-content">
+      <!-- Top Bar -->
+      <header class="top-bar">
+        <div class="top-bar-left">
+          <h1 class="logo"><span class="logo-red">Dash</span>board</h1>
+        </div>
+        <div class="top-bar-center">
+          <div class="search-bar">
+            <span class="material-icons-outlined search-icon">search</span>
+            <input type="text" placeholder="Search your task here...">
+          </div>
+        </div>
+        <div class="top-bar-right">
+          <button class="icon-btn red">
+            <span class="material-icons-outlined">search</span>
+          </button>
+          <button class="icon-btn orange">
+            <span class="material-icons-outlined">notifications</span>
+          </button>
+          <button class="icon-btn coral">
+            <span class="material-icons-outlined">apps</span>
+          </button>
+          <div class="date-display">
+            <span class="day">Tuesday</span>
+            <span class="full-date">20/06/2023</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- Welcome Section -->
+      <section class="welcome-section">
+        <h2 class="welcome-text">Welcome back, Sundar 👋</h2>
+        <div class="welcome-right">
+          <div class="team-avatars">
+            <img src="images/profile.png" alt="Team 1" class="team-avatar">
+            <img src="images/profile.png" alt="Team 2" class="team-avatar">
+            <img src="images/profile.png" alt="Team 3" class="team-avatar">
+            <img src="images/profile.png" alt="Team 4" class="team-avatar">
+            <img src="images/profile.png" alt="Team 5" class="team-avatar">
+          </div>
+          <button class="invite-btn">
+            <span class="material-icons-outlined">person_add</span>
+            Invite
+          </button>
+        </div>
+      </section>
+
+      <!-- Dashboard Content Grid -->
+      <div class="dashboard-grid">
+        <!-- LEFT COLUMN: To-Do -->
+        <div class="todo-section">
+          <div class="section-header">
+            <div class="section-title-group">
+              <span class="material-icons-outlined section-icon">checklist</span>
+              <h3 class="section-title">To-Do</h3>
+            </div>
+            <button class="add-task-btn">
+              <span class="material-icons-outlined">add</span>
+              Add task
+            </button>
+          </div>
+          <div class="todo-meta">
+            <span class="todo-date">20 June</span>
+            <span class="todo-separator">•</span>
+            <span class="todo-label">Today</span>
+          </div>
+
+          <!-- Task Card 1 -->
+          <div class="task-card">
+            <div class="task-card-content">
+              <div class="task-priority-dot red"></div>
+              <div class="task-info">
+                <h4 class="task-title">Attend Nischal's Birthday Party</h4>
+                <p class="task-desc">Buy gifts on the way and pick up cake from the bakery. (6 PM | Fresh Elements)...</p>
+                <div class="task-meta">
+                  <span class="meta-label">Priority: <span class="priority-moderate">Moderate</span></span>
+                  <span class="meta-label">Status: <span class="status-not-started">Not Started</span></span>
+                  <span class="meta-label meta-date">Created on: 20/06/2023</span>
+                </div>
+              </div>
+              <div class="task-images">
+                <img src="images/birthday.png" alt="Birthday party" class="task-thumb">
+                <img src="images/birthday.png" alt="Birthday party" class="task-thumb">
+              </div>
+            </div>
+            <button class="task-menu-btn">
+              <span class="material-icons-outlined">more_horiz</span>
+            </button>
+          </div>
+
+          <!-- Task Card 2 -->
+          <div class="task-card">
+            <div class="task-card-content">
+              <div class="task-priority-dot blue"></div>
+              <div class="task-info">
+                <h4 class="task-title">Landing Page Design for TravelDays</h4>
+                <p class="task-desc">Get the work done by EOD and discuss with client before leaving. (4 PM | Meeting Room)</p>
+                <div class="task-meta">
+                  <span class="meta-label">Priority: <span class="priority-high">High</span></span>
+                  <span class="meta-label">Status: <span class="status-in-progress">In Progress</span></span>
+                  <span class="meta-label meta-date">Created on: 20/06/2023</span>
+                </div>
+              </div>
+              <div class="task-images">
+                <img src="images/landing.png" alt="Landing page" class="task-thumb">
+                <img src="images/landing.png" alt="Landing page" class="task-thumb">
+              </div>
+            </div>
+            <button class="task-menu-btn">
+              <span class="material-icons-outlined">more_horiz</span>
+            </button>
+          </div>
+
+          <!-- Task Card 3 -->
+          <div class="task-card">
+            <div class="task-card-content">
+              <div class="task-priority-dot blue"></div>
+              <div class="task-info">
+                <h4 class="task-title">Presentation on Final Product</h4>
+                <p class="task-desc">Make sure everything is functioning and all the necessities are properly met. Prepare the team and get the documents ready for...</p>
+                <div class="task-meta">
+                  <span class="meta-label">Priority: <span class="priority-moderate">Moderate</span></span>
+                  <span class="meta-label">Status: <span class="status-in-progress">In Progress</span></span>
+                  <span class="meta-label meta-date">Created on: 19/06/2022</span>
+                </div>
+              </div>
+              <div class="task-images">
+                <img src="images/presentation.png" alt="Presentation" class="task-thumb">
+                <img src="images/presentation.png" alt="Presentation" class="task-thumb">
+              </div>
+            </div>
+            <button class="task-menu-btn">
+              <span class="material-icons-outlined">more_horiz</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- RIGHT COLUMN -->
+        <div class="right-column">
+          <!-- Task Status Section -->
+          <div class="task-status-section">
+            <div class="section-header">
+              <div class="section-title-group">
+                <span class="material-icons-outlined section-icon">pie_chart</span>
+                <h3 class="section-title">Task Status</h3>
+              </div>
+            </div>
+            <div class="status-charts">
+              <div class="chart-item">
+                <div class="donut-chart" data-percent="84" data-color="#4CAF50">
+                  <svg viewBox="0 0 120 120">
+                    <circle class="donut-bg" cx="60" cy="60" r="50"></circle>
+                    <circle class="donut-ring" cx="60" cy="60" r="50"></circle>
+                  </svg>
+                  <span class="donut-value">84%</span>
+                </div>
+                <span class="chart-label"><span class="legend-dot green"></span> Completed</span>
+              </div>
+              <div class="chart-item">
+                <div class="donut-chart" data-percent="46" data-color="#2196F3">
+                  <svg viewBox="0 0 120 120">
+                    <circle class="donut-bg" cx="60" cy="60" r="50"></circle>
+                    <circle class="donut-ring" cx="60" cy="60" r="50"></circle>
+                  </svg>
+                  <span class="donut-value">46%</span>
+                </div>
+                <span class="chart-label"><span class="legend-dot blue"></span> In Progress</span>
+              </div>
+              <div class="chart-item">
+                <div class="donut-chart" data-percent="13" data-color="#BDBDBD">
+                  <svg viewBox="0 0 120 120">
+                    <circle class="donut-bg" cx="60" cy="60" r="50"></circle>
+                    <circle class="donut-ring" cx="60" cy="60" r="50"></circle>
+                  </svg>
+                  <span class="donut-value">13%</span>
+                </div>
+                <span class="chart-label"><span class="legend-dot gray"></span> Not Started</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Completed Tasks Section -->
+          <div class="completed-section">
+            <div class="section-header">
+              <div class="section-title-group">
+                <span class="material-icons-outlined section-icon">task_alt</span>
+                <h3 class="section-title">Completed Task</h3>
+              </div>
+            </div>
+
+            <!-- Completed Card 1 -->
+            <div class="completed-card">
+              <div class="completed-dot green"></div>
+              <div class="completed-info">
+                <h4 class="completed-title">Walk the dog</h4>
+                <p class="completed-desc">Take the dog to the park and bring treats as well.</p>
+                <div class="completed-meta">
+                  <span>Status: <span class="status-completed">Completed</span></span>
+                  <span class="completed-date">Completed 2 days ago.</span>
+                </div>
+              </div>
+              <div class="completed-images">
+                <img src="images/dog.png" alt="Walk the dog" class="completed-thumb">
+                <img src="images/dog.png" alt="Walk the dog" class="completed-thumb">
+              </div>
+              <button class="task-menu-btn">
+                <span class="material-icons-outlined">more_horiz</span>
+              </button>
+            </div>
+
+            <!-- Completed Card 2 -->
+            <div class="completed-card">
+              <div class="completed-dot green"></div>
+              <div class="completed-info">
+                <h4 class="completed-title">Conduct meeting</h4>
+                <p class="completed-desc">Meet with the client and finalize requirements.</p>
+                <div class="completed-meta">
+                  <span>Status: <span class="status-completed">Completed</span></span>
+                  <span class="completed-date">Completed 2 days ago.</span>
+                </div>
+              </div>
+              <div class="completed-images">
+                <img src="images/meeting.png" alt="Meeting" class="completed-thumb">
+                <img src="images/meeting.png" alt="Meeting" class="completed-thumb">
+              </div>
+              <button class="task-menu-btn">
+                <span class="material-icons-outlined">more_horiz</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
